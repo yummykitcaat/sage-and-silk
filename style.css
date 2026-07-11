@@ -1,0 +1,527 @@
+/* ==================== GLOBAL STYLES ==================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #a4a574;
+    --cream-bg: #f5f1ed;
+    --light-cream: #ebe7e3;
+    --text-dark: #2b2b2b;
+    --text-light: #6b6b6b;
+    --border-color: #e0dcd8;
+    --white: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Georgia', 'Garamond', serif;
+    background-color: var(--cream-bg);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* ==================== HEADER / NAVIGATION ==================== */
+
+.header {
+    background-color: var(--cream-bg);
+    padding: 30px 0;
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--text-dark);
+    font-style: italic;
+}
+
+.nav {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text-light);
+    font-size: 15px;
+    transition: color 0.3s ease;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+.cart-btn {
+    background-color: var(--primary-color);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    color: var(--white);
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 500;
+}
+
+.cart-btn:hover {
+    background-color: #93945f;
+}
+
+/* ==================== HERO SECTION ==================== */
+
+.hero {
+    padding: 80px 40px;
+    background-color: var(--cream-bg);
+}
+
+.hero-image {
+    max-width: 1200px;
+    margin: 0 auto;
+    border-radius: 40px;
+    overflow: hidden;
+    height: 500px;
+    background-color: #b8b8c8;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ==================== BANNER SECTION ==================== */
+
+.banner {
+    padding: 80px 40px;
+    background-color: var(--cream-bg);
+    text-align: center;
+}
+
+.banner-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.banner-tagline {
+    font-size: 14px;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 500;
+}
+
+.banner-headline {
+    font-size: 64px;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+    line-height: 1.2;
+    font-weight: 400;
+}
+
+.banner-subheading {
+    font-size: 18px;
+    color: var(--text-light);
+    margin-bottom: 40px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.cta-btn {
+    background-color: var(--primary-color);
+    border: none;
+    padding: 14px 40px;
+    border-radius: 30px;
+    color: var(--text-dark);
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 600;
+}
+
+.cta-btn:hover {
+    background-color: #93945f;
+}
+
+/* ==================== MISSION SECTION ==================== */
+
+.mission {
+    padding: 80px 0;
+    background-color: var(--light-cream);
+}
+
+.mission-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.mission-label {
+    font-size: 13px;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 500;
+}
+
+.mission-headline {
+    font-size: 48px;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+    line-height: 1.3;
+    font-weight: 400;
+}
+
+.mission-text {
+    font-size: 16px;
+    color: var(--text-light);
+    line-height: 1.8;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.mission-card {
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+}
+
+.mission-card-label {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.mission-card-headline {
+    font-size: 24px;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.mission-card-text {
+    font-size: 15px;
+    color: var(--text-light);
+    line-height: 1.8;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* ==================== PRODUCTS SECTION ==================== */
+
+.products {
+    padding: 80px 0;
+    background-color: var(--cream-bg);
+}
+
+.products-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.products-headline {
+    font-size: 48px;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.products-subheading {
+    font-size: 16px;
+    color: var(--text-light);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+    width: 100%;
+    height: 300px;
+    background-color: #b8b8c8;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-card > * {
+    padding: 0 25px;
+}
+
+.product-image {
+    padding: 0;
+}
+
+.product-name {
+    font-size: 22px;
+    color: var(--text-dark);
+    margin-top: 25px;
+    margin-bottom: 12px;
+    font-weight: 400;
+}
+
+.product-description {
+    font-size: 14px;
+    color: var(--text-light);
+    margin-bottom: 20px;
+    line-height: 1.6;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.product-btn {
+    background-color: var(--primary-color);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    color: var(--text-dark);
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 25px;
+    transition: background-color 0.3s ease;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 600;
+}
+
+.product-btn:hover {
+    background-color: #93945f;
+}
+
+/* ==================== FOUNDERS SECTION ==================== */
+
+.founders {
+    padding: 80px 0;
+    background-color: var(--light-cream);
+}
+
+.founders-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.founder-card {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 30px;
+}
+
+.founder-image {
+    width: 100%;
+    height: 250px;
+    background-color: #b8b8c8;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.founder-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.founder-name {
+    font-size: 26px;
+    color: var(--text-dark);
+    margin-bottom: 10px;
+    font-weight: 400;
+}
+
+.founder-badge {
+    display: inline-block;
+    background-color: var(--light-cream);
+    color: var(--primary-color);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 6px 14px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 600;
+}
+
+.founder-note {
+    font-size: 15px;
+    color: var(--text-light);
+    line-height: 1.6;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* ==================== FOOTER ==================== */
+
+.footer {
+    background-color: var(--light-cream);
+    padding: 60px 0 40px;
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.footer-logo {
+    font-size: 24px;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.footer-description {
+    font-size: 15px;
+    color: var(--text-light);
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.footer-copyright {
+    font-size: 13px;
+    color: var(--text-light);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.newsletter-heading {
+    font-size: 18px;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 12px;
+}
+
+.newsletter-input {
+    flex: 1;
+    padding: 14px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 25px;
+    font-size: 14px;
+    background-color: var(--white);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.newsletter-input::placeholder {
+    color: #b0a8a0;
+}
+
+.newsletter-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(164, 165, 116, 0.1);
+}
+
+.newsletter-btn {
+    background-color: #2b2b2b;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 25px;
+    color: var(--white);
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 600;
+}
+
+.newsletter-btn:hover {
+    background-color: #1a1a1a;
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav {
+        gap: 20px;
+    }
+
+    .banner-headline {
+        font-size: 40px;
+    }
+
+    .mission-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .founders-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero-image {
+        height: 300px;
+    }
+}
